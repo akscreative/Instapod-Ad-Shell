@@ -1,0 +1,42 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instapod Kiosk Shell</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="kiosk-shell">
+
+        <!-- OTP Verification Screen -->
+        <div id="otp-screen" class="screen">
+            <iframe
+                id="otp-frame"
+                title="Instapod OTP Verification"
+            ></iframe>
+        </div>
+
+        <!-- Advertisement Screen -->
+        <div id="ad-screen" class="screen hidden">
+
+            <div id="player-container">
+                <div id="youtube-player"></div>
+            </div>
+
+            <button id="return-button">
+                Touch to Print
+            </button>
+
+        </div>
+
+    </div>
+
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+    <script src="https://www.youtube.com/iframe_api"></script>
+
+</body>
+</html>
