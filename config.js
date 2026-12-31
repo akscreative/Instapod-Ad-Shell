@@ -4,7 +4,7 @@ const CONFIG = {
 
     YOUTUBE_PLAYLIST_ID: "PLc-JMKaguLaI",
 
-    IDLE_TIMEOUT: 10000,
+    IDLE_TIMEOUT: 240000,
 
     MUTE_VIDEO: false,
 
